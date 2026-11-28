@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funtime Adventures</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="launcher" class="launcher">
+    <div class="brand-mark" aria-hidden="true">★</div>
+    <h1>Funtime Adventures</h1>
+    <p>A tiny, entirely harmless visual adventure.</p>
+    <button id="start">Start Adventure</button>
+  </main>
+
+  <main id="breach" class="breach hidden" aria-live="polite">
+    <canvas id="glitch" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <section class="terminal">
+      <header><span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span><span class="title">TRAKING SECURITY TERMINAL // FAKE SIMULATION</span></header>
+      <div class="skull" role="img" aria-label="Skull symbol">☠</div>
+      <pre id="output"></pre>
+      <div class="progress-wrap"><div id="progress"></div></div>
+    </section>
+    <button id="quit" class="quit">QUIT DEMO</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
